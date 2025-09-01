@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 3</title>
+</head>
+<!-- Thuộc tính của form -->
+<!-- 
+action: xác định nơi mà dữ liệu của biểu mẫu sẽ được gửi đến.
+target: _self/_blank
+method: post/get
+autocomplete: gợi ý
+novalidate: không cần đúng
+placeholder: ví dụ
+ -->
+
+<!-- input-type -->
+
+<body>
+    <h2>Câu 1: Tạo form Đăng ký tài khoản</h2>
+    <p><b>Yêu cầu:</b> Tạo form <b>Đăng ký tài khoản</b> như bên dưới.</p>
+    <form action="" target="_self" autocomplete="on">
+        <label for="name">Họ tên:</label>
+        <br>
+        <input id="name" type="text" name="ho_ten" placeholder="Ví dụ: nguyen van a">
+        <br>
+        <label for="email">Email</label>
+        <br>
+        <input id="email" type="email" name="Email_" placeholder="Ví dụ: nguyenvana@gmail.com">
+        <br>
+        <label for="password">Mật Khẩu</label>
+        <br>
+        <input id="password" type="password" name="Mat_khau">
+        <br>
+        <br>
+        <button>Đăng Ký</button>
+    </form>
+
+    <h2>Câu 2: Tạo forrm Đăng ký chi tiết</h2>
+    <p><b>Yêu cầu: </b>Tạo forrm <b>Đăng ký chi tiết</b> như bên dưới.</p>
+    <form action="" target="_self" autocomplete="on">
+        <label for="name">Họ tên:</label>
+        <br>
+        <input id="name" type="text" name="ho_ten">
+        <br>
+        <label for="email">Email</label>
+        <br>
+        <input id="email" type="email" name="Email_">
+        <br>
+        <label for="password">Mật Khẩu</label>
+        <br>
+        <input id="password" type="password" name="xn_mat_khau">
+        <br>
+        <label for="ConfirmPassword">Xác nhận mật Khẩu</label>
+        <br>
+        <input id="ConfirmPassword" type="password" name="xn_mat_khau">
+        <br>
+        <label> Giới tính: </label>
+        <br>
+        <input id="sex" type="radio" name="gioi_tinh" value="Nam">
+        <label for="sex">Nam</label><br>
+        <input id="sex1" type="radio" name="gioi_tinh" value="Nữ">
+        <label for="sex1">Nữ</label><br>
+        <input id="sex2" type="radio" name="gioi_tinh" value="Khác">
+        <label for="sex2">Khác</label>
+        <br>
+        <label for="country">Quốc gia: </label>
+        <br>
+        <select name="quoc_gia" id="country">
+            <option value="viet-nam">Việt Nam</option>
+            <option value="nhat-ban">Nhật Bản</option>
+            <option value="trung-quoc">Trung Quốc</option>
+            <option value="khac">Khác</option>
+        </select>
+        <br>
+        <br>
+        <button>Đăng Ký</button>
+    </form>
+
+
+    <h2>Câu 3: Tạo form đánh giá sản phẩm</h2>
+    <p><b>Yêu cầu:</b> Tạo form <b>Đánh giá sản phẩm </b>như bên dưới.</p>
+    <form action="">
+        <label for="name-product">Tên sản phẩm: </label>
+        <br>
+        <input id="name-product" type="text" name="san-pham">
+        <br>
+        <label>Đánh giá: </label>
+        <br>
+        <input id="rating5" type="radio" name="danh-gia" value="5 sao">
+        <label for="rating5">5 sao</label> <br>
+        <input id="rating4" type="radio" name="danh-gia" value="4 sao">
+        <label for="rating4">4 sao</label> <br>
+        <input id="rating3" type="radio" name="danh-gia" value="3 sao">
+        <label for="rating3">3 sao</label> <br>
+        <input id="rating2" type="radio" name="danh-gia" value="2 sao">
+        <label for="rating2">2 sao</label> <br>
+        <input id="rating1" type="radio" name="danh-gia" value="1 sao">
+        <label for="rating1">1 sao</label> <br>
+        <br>
+        <label for="comments">Bình luận: </label><br>
+        <textarea name="binh-luan" id="comments" rows="4"></textarea>
+        <br>
+        <br>
+        <button>Gửi đánh giá</button>
+    </form>
+
+
+    <h2>Câu 4: Tạo form Liên hệ</h2>
+    <form action="" target="_self" autocomplete="on">
+        <p><b>Yêu cầu: </b>Tạo form <b>Liên hệ</b> như bên dưới.</p>
+        <label for="hovaten">Họ và tên: </label>
+        <br>
+        <input type="text" id="hovaten" name="fullname">
+        <br>
+        <label for="E">Email: </label>
+        <br>
+        <input type="email" id="E" name="Email">
+        <br>
+        <label for="ND">Nội dung tin nhắn</label>
+        <br>
+        <textarea name="ND_tinnhan" id="ND" rows="4"></textarea>
+        <br>
+        <br>
+        <button>Gửi tin nhắn</button>
+    </form>
+
+
+    <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Đặt phòng khách sạn </b>như bên dưới.</p>
+    <form action="" target="_self" autocomplete="on">
+        <label for="">Họ và tên: </label>
+        <br>
+        <input type="text" name="" id="">
+        <br>
+        <label for="">Email</label>
+        <br>
+        <input type="email" id="" name="">
+        <br>
+        <label for="ngay-nhan">Ngày nhận phòng: </label>
+        <br>
+        <input type="date" id="ngay-nhan" name="ngay-nhan-phong">
+        <br>
+        <label for="ngay-tra">Ngày trả phòng: </label>
+        <br>
+        <input type="date" id="ngay-tra" name="ngay-tra-phong">
+        <br>
+        <label for="room">Loại phòng: </label>
+        <br>
+        <select name="loai-phong" id="room">
+            <option value="phong-thuong">Phòng thường</option>
+            <option value="phong-vip">Phòng VIP</option>
+            <option value="phong-gia-dinh">Phòng gia đình</option>
+        </select>
+        <br>
+        <label for="yeu-cau">Yêu cầu đặc biệt: </label><br>
+        <textarea rows="4" id="yeu-cau" name="yc-db"></textarea>
+        <br>
+        <br>
+        <button>Đặt phòng</button>
+    </form>
+
+
+    <h2>Câu 6: Tạo form Tìm kiếm</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Tìm kiếm </b>như bên dưới.</p>
+    <form action="" target="_self" autocomplete="on">
+        <input type="text" placeholder="Nhập từ khóa" name="searchQuery">
+        <button>Tìm kiếm</button>
+    </form>
+
+</html>
